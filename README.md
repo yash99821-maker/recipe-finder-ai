@@ -1,6 +1,6 @@
 # Recipe Finder
 
-Live demo: https://tera-vercel-link.vercel.app
+Live demo: https://recipe-finder-ai-sage.vercel.app
 
 A frontend-only React (Vite) app that searches recipes using the free [TheMealDB API](https://www.themealdb.com/api.php). Search a dish, browse result cards, open one to see ingredients and instructions.
 
